@@ -108,7 +108,4 @@ OTP keys use the `otp_` prefix and are deliberately skipped during save/load. Th
 - Separate the engine into header/source modules
 - Add a configurable capacity and stronger persistence format
 
-## License
-
-MIT — see [LICENSE](LICENSE).
 
