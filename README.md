@@ -34,8 +34,8 @@ MiniKV/
 │   └── sample-outputs.md
 ├── screenshots/
 ├── README.md
-├── .gitignore
-└── LICENSE
+└── .gitignore
+
 ```
 
 ## Requirements
